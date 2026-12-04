@@ -32,5 +32,15 @@ htmlcov/
 ## Jupyter Notebook
 .ipynb_checkpoints/
 
+## Obsidian
+# Interface state and search indexes, specific to one machine
+.obsidian/workspace*.json
+.obsidian/copilot-index-*.json
+# Plugin code, reinstalled from the community registry after a clone. Two files per plugin are
+# tracked: `manifest.json` (version) and `data.json` (settings, to check for credentials).
+.obsidian/plugins/*/*
+!.obsidian/plugins/*/manifest.json
+!.obsidian/plugins/*/data.json
+
 ## Documentation Build
 docs/_build/
