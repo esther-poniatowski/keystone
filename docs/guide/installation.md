@@ -3,7 +3,8 @@
 ## Prerequisites
 
 - Python >= 3.12
-- conda (recommended) or pip
+- pip
+- conda, for the environment of a development clone
 
 ## Using pip
 
@@ -11,14 +12,6 @@ The package installs directly from the GitHub repository:
 
 ```sh
 pip install git+https://github.com/{{ github_user }}/{{ repo_name }}.git
-```
-
-## Using conda
-
-The package is available on the `{{ channel_name }}` channel:
-
-```sh
-conda install -c {{ channel_name }} {{ package_name }}
 ```
 
 ## From Source
