@@ -9,8 +9,7 @@ variables, and CLI flags. Specify the precedence order if multiple sources overl
 
 ## Config Directory
 
-The `config/` directory holds tool and linter configurations, not application
-settings.
+The `config/` directory holds tool and linter configurations, not application settings.
 
 ### `config/tools/`
 

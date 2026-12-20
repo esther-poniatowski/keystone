@@ -15,8 +15,7 @@ Developer documentation for {{ package_name }}'s architecture and implementation
 | `docs/api/` | API reference generated from the docstrings, committed so that GitHub displays it | No |
 | `docs/_build/` | Cache and HTML preview, ignored by Git | No |
 
-Only `docs/_src/index.md` holds a `{toctree}`, since GitHub displays that directive as raw text. The
-prose pages link to each other with plain Markdown links.
+Only `docs/_src/index.md` holds a `{toctree}`, since GitHub displays that directive as raw text. The prose pages link to each other with plain Markdown links.
 
 After a change of a docstring, regenerate the API reference and commit it with the change:
 

@@ -99,8 +99,7 @@ import {{ package_name }}
 <!-- OPTIONAL -->
 | [Architecture](docs/architecture.md) | Design strategy, module organization, layers |
 
-Full API documentation and rendered guides are also available at
-[{{ github_user }}.github.io/{{ repo_name }}](https://{{ github_user }}.github.io/{{ repo_name }}/).
+Full API documentation and rendered guides are also available at [{{ github_user }}.github.io/{{ repo_name }}](https://{{ github_user }}.github.io/{{ repo_name }}/).
 
 ---
 
@@ -116,8 +115,7 @@ Contribution guidelines are described in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Author**: @{{ github_user }}
 
-For academic use, the GitHub "Cite this repository" feature generates citations in
-various formats. The [citation metadata](CITATION.cff) file is also available.
+For academic use, the GitHub "Cite this repository" feature generates citations in various formats. The [citation metadata](CITATION.cff) file is also available.
 
 <!-- OPTIONAL -->
 ### Third-Party Dependencies
@@ -129,5 +127,4 @@ various formats. The [citation metadata](CITATION.cff) file is also available.
 
 ## License
 
-This project is licensed under the terms of the
-[GNU General Public License v3.0](LICENSE).
+This project is licensed under the terms of the [GNU General Public License v3.0](LICENSE).
