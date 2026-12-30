@@ -98,7 +98,7 @@ markdown_anchor_signatures = True
 
 
 def setup(app):
-    from sphinx_markdown_builder.contexts import SubContext, SubContextParams
+    from sphinx_markdown_builder.contexts import SubContext, SubContextParams, WrappedContext
     from sphinx_markdown_builder.translator import (
         MarkdownTranslator,
         pushing_context,
@@ -132,3 +132,15 @@ def setup(app):
 
     MarkdownTranslator.visit_abbreviation = visit_abbreviation
     MarkdownTranslator.depart_abbreviation = depart_abbreviation
+
+    # Napoleon translates the NumPy `Examples`, `Notes` and `References`
+    # sections into rubrics, which sphinx_markdown_builder renders as "###"
+    # headings: the level of the documented functions and classes, so each
+    # section reads as a sibling of the members. A rubric stands outside the
+    # sectioning of the document, so render it as a bold paragraph.
+
+    @pushing_context
+    def visit_rubric(self, _node):
+        self._push_context(WrappedContext("**", "**", params=SubContextParams(2, 2)))
+
+    MarkdownTranslator.visit_rubric = visit_rubric
