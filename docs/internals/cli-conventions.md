@@ -38,10 +38,10 @@ A tool may give a status above 3 to a failure of its own, such as a held lock or
 A tool resolves its root and locates its configuration file through [Hodegos](https://github.com/esther-poniatowski/hodegos). The [specification of Hodegos](https://github.com/esther-poniatowski/hodegos/blob/main/docs/specification.md) fixes three rules:
 
 - the order of the sources of the root;
-- the places of the configuration file: the root, `.config/` and `config/`;
+- the ordinary places of the configuration file and the named places supplied by the command;
 - the errors of a discovery.
 
-A configuration file kept anywhere else is named with `--config`.
+The option `--config PATH` selects a file for the resolved root. A tool may also let a command bind a file to a folder. For this purpose, the tool offers `--config-for DIR FILE`. The pair declares a named place of the folder `DIR` at the path `FILE`. The two options are exclusive.
 
 A tool declares its convention once, in its own code:
 
@@ -49,7 +49,7 @@ A tool declares its convention once, in its own code:
 - the extensions of its file;
 - whether it stacks one file per folder.
 
-Hodegos leaves one rule to the tool. Without any configuration file, the tool runs on its built-in defaults, unless it needs a value that no default supplies. A file named by `--config` and absent is an error.
+Hodegos leaves one rule to the tool. Without any configuration file, the tool runs on its built-in defaults, unless it needs a value that no default supplies. A missing file named by either option is an error.
 
 *Principle.* One implementation of the discovery, with its conformance cases, keeps every tool consistent, where a rule restated in each tool drifts.
 
