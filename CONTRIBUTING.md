@@ -119,6 +119,10 @@ Custom word lists for CSpell (VS Code spell checker):
 | `python.txt`  | Python language terms       |
 | `tools.txt`   | Development tool names      |
 
+### `config/hermeneia.yml` — Prose Linting
+
+Configuration of the prose linter Hermeneia. Hermeneia finds the file in the folder `config/` through Hodegos. Therefore, a run from the repository root needs no option `--config`. The readers of the tool repositories know each abbreviation of the list `ignore_acronym_tokens.add` without its full form.
+
 ### Rationale
 
 - **Modularity**: Each tool's configuration is self-contained and independently editable.

@@ -34,6 +34,10 @@ Word lists for the CSpell spell-checker extension:
 | `python.txt` | Python names (functions, modules) and programming concepts. |
 | `tools.txt` | Tool-specific names and project management concepts. |
 
+### `config/hermeneia.yml`
+
+The prose linter Hermeneia reads this file from the folder `config/` without the option `--config`. The readers of the tool repositories know each abbreviation of the list `ignore_acronym_tokens.add` without its full form.
+
 ## Application Settings
 
 <!--
